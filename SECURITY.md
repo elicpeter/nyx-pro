@@ -4,7 +4,7 @@
 
 Please report security issues privately. Do not open a public GitHub issue for a vulnerability.
 
-Use [GitHub Security Advisories](https://github.com/nyx-sec/nyx-agent/security/advisories/new) to file a private report. If that link is unavailable for your fork or mirror, contact the maintainer privately and include the same information listed below.
+Use [GitHub Security Advisories](https://github.com/getnyx/nyctos/security/advisories/new) to file a private report. If that link is unavailable for your fork or mirror, contact the maintainer privately and include the same information listed below.
 
 Include:
 

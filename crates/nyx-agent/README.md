@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nyx-sec/nyx-agent/main/assets/nyx-agent-readme-header.png" alt="Nyx Agent" width="640"/>
+  <img src="https://raw.githubusercontent.com/getnyx/nyctos/main/assets/nyx-agent-readme-header.png" alt="Nyx Agent" width="640"/>
 
 **Run a live pentest against a dev app you control. Nyx Agent reads the repo, drives the local target, verifies findings, and gives you proof instead of a guess list.**
 
   <p>
-    <a href="https://github.com/nyx-sec/nyx-agent/blob/main/LICENSE.md"><img alt="License: AGPLv3-or-later" src="https://img.shields.io/badge/license-AGPLv3--or--later-0f172a?style=flat-square" /></a>
+    <a href="https://github.com/getnyx/nyctos/blob/main/LICENSE.md"><img alt="License: AGPLv3-or-later" src="https://img.shields.io/badge/license-AGPLv3--or--later-0f172a?style=flat-square" /></a>
     <a href="https://www.rust-lang.org/"><img alt="Rust 1.88+" src="https://img.shields.io/badge/rust-1.88%2B-f97316?style=flat-square&logo=rust&logoColor=white" /></a>
     <a href="https://pnpm.io/"><img alt="pnpm frontend" src="https://img.shields.io/badge/pnpm-frontend-facc15?style=flat-square&logo=pnpm&logoColor=111827" /></a>
-    <a href="https://github.com/nyx-sec/nyx"><img alt="nyx scanner" src="https://img.shields.io/badge/scanner-nyx-2563eb?style=flat-square" /></a>
+    <a href="https://github.com/getnyx/nyx"><img alt="nyx scanner" src="https://img.shields.io/badge/scanner-nyx-2563eb?style=flat-square" /></a>
   </p>
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/nyx-sec/nyx-agent/main/assets/screenshots/demo.gif" alt="Nyx Agent dashboard walkthrough showing pentest options, a live local run, verified vulnerabilities, and proof details" width="900"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/getnyx/nyctos/main/assets/screenshots/demo.gif" alt="Nyx Agent dashboard walkthrough showing pentest options, a live local run, verified vulnerabilities, and proof details" width="900"/></p>
 
 ## Pentest locally, prove locally
 
@@ -29,7 +29,7 @@ The target stays local. The API binds to loopback by default. Run history,
 traces, evidence, triage state, and replay artifacts live in the Nyx Agent
 product store on the operator machine.
 
-<p align="center"><img src="https://raw.githubusercontent.com/nyx-sec/nyx-agent/main/assets/screenshots/project-workspace.png" alt="Nyx Agent project workspace with a live pentest, verified risk, target status, repositories, and recent activity" width="900"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/getnyx/nyctos/main/assets/screenshots/project-workspace.png" alt="Nyx Agent project workspace with a live pentest, verified risk, target status, repositories, and recent activity" width="900"/></p>
 
 ## What a run does
 
@@ -44,7 +44,7 @@ product store on the operator machine.
 | **Chain reasoning** | Inspect graph evidence and, when an optional provider-authorized CLI runtime is configured, read/search repo code to connect low-level leads into higher-impact paths. |
 | **Triage** | Store verified vulnerabilities with confidence, status, evidence, and run attribution. |
 
-<p align="center"><img src="https://raw.githubusercontent.com/nyx-sec/nyx-agent/main/assets/screenshots/live-pentest.png" alt="Nyx Agent live pentest run with app readiness, auth sessions, repo progress, pentest phases, and live verifier proof" width="900"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/getnyx/nyctos/main/assets/screenshots/live-pentest.png" alt="Nyx Agent live pentest run with app readiness, auth sessions, repo progress, pentest phases, and live verifier proof" width="900"/></p>
 
 ## CLI first, dashboard when it matters
 
@@ -63,9 +63,9 @@ nyx-agent pr-comment --run-id <id>
 Use the dashboard when you want to watch a live run, inspect proof, update
 triage, or keep project setup in one place.
 
-<p align="center"><img src="https://raw.githubusercontent.com/nyx-sec/nyx-agent/main/assets/screenshots/verified-vulnerabilities.png" alt="Nyx Agent verified vulnerability list with risk scores, confidence, source location, and triage tabs" width="900"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/getnyx/nyctos/main/assets/screenshots/verified-vulnerabilities.png" alt="Nyx Agent verified vulnerability list with risk scores, confidence, source location, and triage tabs" width="900"/></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/nyx-sec/nyx-agent/main/assets/screenshots/vulnerability-detail.png" alt="Nyx Agent vulnerability detail page with live evidence, business impact, reproduction steps, and remediation" width="900"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/getnyx/nyctos/main/assets/screenshots/vulnerability-detail.png" alt="Nyx Agent vulnerability detail page with live evidence, business impact, reproduction steps, and remediation" width="900"/></p>
 
 ## Local app setup
 
@@ -134,11 +134,11 @@ production-relevant trust boundary or a real local-secret risk.
 
 ## Docs
 
-- [Operator docs](https://nyxsec.dev/docs/agent)
-- [Configuration](https://github.com/nyx-sec/nyx-agent/blob/main/docs/config.md)
-- [CLI reference](https://github.com/nyx-sec/nyx-agent/blob/main/docs/cli.md)
-- [HTTP API](https://github.com/nyx-sec/nyx-agent/blob/main/docs/api.md)
-- [Product store](https://github.com/nyx-sec/nyx-agent/blob/main/docs/product-store.md)
+- [Operator docs](https://getnyx.io/docs/nyctos)
+- [Configuration](https://github.com/getnyx/nyctos/blob/main/docs/config.md)
+- [CLI reference](https://github.com/getnyx/nyctos/blob/main/docs/cli.md)
+- [HTTP API](https://github.com/getnyx/nyctos/blob/main/docs/api.md)
+- [Product store](https://github.com/getnyx/nyctos/blob/main/docs/product-store.md)
 
 ## Support and commercial use
 
@@ -154,9 +154,9 @@ their chosen API provider, local endpoint, or installed CLI.
 ## License
 
 Nyx Agent is open source under AGPLv3-or-later. See the
-[license](https://github.com/nyx-sec/nyx-agent/blob/main/LICENSE.md).
+[license](https://github.com/getnyx/nyctos/blob/main/LICENSE.md).
 Contributions are accepted under the
-[Nyx Agent Contributor License Agreement](https://github.com/nyx-sec/nyx-agent/blob/main/CLA.md)
+[Nyx Agent Contributor License Agreement](https://github.com/getnyx/nyctos/blob/main/CLA.md)
 so the project can remain open while commercial licenses are available for
 organizations that need them. The upstream `nyx` scanner is a separate
 GPL-3.0-or-later project.

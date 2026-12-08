@@ -19,8 +19,8 @@ edition = "2021"
 rust-version = "1.88"
 license = "AGPL-3.0-or-later"
 authors = ["Eli Peter <licensing@nyx.dev>"]
-repository = "https://github.com/nyx-sec/nyx-agent"
-homepage = "https://nyxsec.dev/agent"
+repository = "https://github.com/getnyx/nyctos"
+homepage = "https://getnyx.io/nyctos"
 readme = "README.md"
 
 [workspace.dependencies]

@@ -8,4 +8,4 @@ from crates.io with versioned internal dependencies. It is not intended as
 a stable public API; downstream users should install and run `nyx-agent`
 instead.
 
-Repository: <https://github.com/nyx-sec/nyx-agent>
+Repository: <https://github.com/getnyx/nyctos>

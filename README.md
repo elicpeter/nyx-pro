@@ -7,7 +7,10 @@
     <a href="LICENSE.md"><img alt="License: AGPLv3-or-later" src="https://img.shields.io/badge/license-AGPLv3--or--later-0f172a?style=flat-square" /></a>
     <a href="https://www.rust-lang.org/"><img alt="Rust 1.88+" src="https://img.shields.io/badge/rust-1.88%2B-f97316?style=flat-square&logo=rust&logoColor=white" /></a>
     <a href="https://pnpm.io/"><img alt="pnpm frontend" src="https://img.shields.io/badge/pnpm-frontend-facc15?style=flat-square&logo=pnpm&logoColor=111827" /></a>
-    <a href="https://github.com/nyx-sec/nyx"><img alt="nyx scanner" src="https://img.shields.io/badge/scanner-nyx-2563eb?style=flat-square" /></a>
+    <a href="https://github.com/getnyx/nyx"><img alt="nyx scanner" src="https://img.shields.io/badge/scanner-nyx-2563eb?style=flat-square" /></a>
+  </p>
+  <p>
+    <a href="https://getnyx.io/nyctos">Website</a> · <a href="https://getnyx.io/docs/nyctos">Docs</a>
   </p>
 </div>
 
